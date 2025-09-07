@@ -1,0 +1,103 @@
+/* Estilos gerais do corpo da página */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f0f0f0; /* Mesmo cinza claro do fundo da imagem */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #333;
+}
+
+/* Container principal da página de login */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+/* Caixa de login */
+.login-box {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+/* Título principal */
+.login-box h1 {
+    font-family: 'Merriweather', serif; /* Fonte similar aos títulos da imagem */
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 2em;
+}
+
+/* Grupos de input (label + campo) */
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #555;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1em;
+    box-sizing: border-box; /* Garante que o padding não afete a largura total */
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #8B4513; /* Um tom de marrom para o foco, combinando com o estilo */
+    box-shadow: 0 0 5px rgba(139, 69, 19, 0.2);
+}
+
+/* Botão de submit */
+.btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #6a3e2d; /* Tom de marrom escuro/vinho inspirado na estética */
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1em;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #522e20;
+}
+
+/* Links auxiliares */
+.links {
+    margin-top: 20px;
+}
+
+.links a {
+    color: #6a3e2d;
+    text-decoration: none;
+    font-size: 0.9em;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.links a:hover {
+    text-decoration: underline;
+    color: #522e20;
+}

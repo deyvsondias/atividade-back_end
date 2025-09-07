@@ -1,0 +1,151 @@
+/* Configurações Gerais */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container Principal */
+.container {
+    max-width: 800px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Cabeçalho e Imagem Principal */
+header {
+    width: 100%;
+}
+
+.header-image {
+    width: 100%;
+    display: block;
+}
+
+/* Seção "Sobre" */
+.sobre {
+    padding: 25px;
+    text-align: center;
+}
+
+.sobre h1 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.sobre p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin: 15px 0;
+}
+
+.missao {
+    color: #cc0000;
+    font-weight: bold;
+}
+
+/* Botão "Trabalhe Conosco" */
+.btn-trabalhe {
+    display: inline-block;
+    padding: 8px 15px;
+    margin-top: 20px;
+    border: 1px solid #ccc;
+    background-color: #f0f0f0;
+    color: #333;
+    text-decoration: none;
+    font-size: 0.9em;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.btn-trabalhe:hover {
+    background-color: #e0e0e0;
+    border-color: #bbb;
+}
+
+/* --- OPÇÃO 1: ESTILO FANTASMA --- */
+.btn-login {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: transparent; /* Fundo transparente */
+    color: #633636; /* Texto branco */
+    padding: 10px 22px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    border: 2px solid #ffffff; /* Borda branca */
+    transition: all 0.3s ease; /* Transição suave para todos os efeitos */
+    z-index: 10;
+    text-transform: uppercase; /* Deixa o texto em maiúsculas */
+    letter-spacing: 1px; /* Aumenta o espaçamento entre as letras */
+}
+
+.btn-login:hover {
+    background-color: #ffffff; /* Fundo fica branco ao passar o mouse */
+    color: #333333; /* Texto fica escuro */
+    transform: translateY(-2px); /* Leve elevação do botão */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra para dar profundidade */
+}
+
+/* Linha Divisória */
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #ddd;
+    margin: 20px 0;
+}
+
+
+/* Seção "Benefícios" */
+.beneficios {
+    padding: 25px;
+}
+
+.beneficios h2 {
+    text-align: center;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+}
+
+.beneficios-content {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+
+.beneficios ul {
+    list-style: none;
+    padding: 0;
+}
+
+.beneficios li {
+    font-style: italic;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.beneficios-image {
+    max-width: 200px;
+    height: auto;
+    border: 1px solid #ddd;
+}
+
+/* Responsividade para Telas Menores */
+@media (max-width: 600px) {
+    .beneficios-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .beneficios-image {
+        margin-top: 20px;
+        max-width: 100%;
+    }
+}
